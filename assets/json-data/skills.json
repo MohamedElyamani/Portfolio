@@ -130,6 +130,11 @@
       "skills": [
         {
             "id": 1,
+            "name": "React.js",
+            "icon": "<i class='fa-brands fa-react'></i>"
+        },
+        {
+            "id": 2,
             "name": "C#",
             "icon": "<i class='fa-solid fa-code'></i>"
         },
