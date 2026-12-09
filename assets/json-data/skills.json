@@ -77,11 +77,6 @@
           "name": "RXJS",
           "iconType": "image",
           "icon": "./assets/imgs/rxjs.svg"
-        },
-        {
-          "id": 6,
-          "name": "Figma",
-          "icon": "<i class='fa-brands fa-figma'></i>"
         }
       ]
     },
@@ -151,6 +146,11 @@
           "id": 3,
           "name": "SQL",
           "icon": "<i class='fa-solid fa-database'></i>"
+        },
+        {
+          "id": 4,
+          "name": "Figma",
+          "icon": "<i class='fa-brands fa-figma'></i>"
         }
       ]
     }
