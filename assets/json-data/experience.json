@@ -1,35 +1,40 @@
 {
   "experiences": [
     {
-      "jobTitle": "ABP Developer",
-      "company": "Horizon Group (Egypt branch)",
-      "period": "Oct 2023 - Present",
-      "responsibilities": [
-        "DevEnhance and maintaining a Mini ERP System using the ABP Framework, focusing on creating user interfaces, APIs, and entity design.",
-        "Designing and implementing front-end components with Angular, including a Point of Sale (POS) System to handle item purchases, returns, discount calculations, tax computations, and generating invoices with printing capabilities.",
-        "Collaborating with the backend team to ensure seamless integration between the front-end and back-end systems.",
-        "Responsible for UI design to deliver user-friendly, intuitive, and visually appealing interfaces."
-      ],
-      "tools": [
-        "ABP Framework",
-        "Entity Framework",
-        "OOP",
-        "SQL Server",
-        "Angular 2+"
-      ]
-    },
-     {
       "jobTitle": "Angular Developer",
       "company": "National Digital Solutions (NDS)",
       "period": "Sep 2025 - Feb 2026 (6 months project)",
       "responsibilities": [
-        "Developed Angular-based UI modules for an enterprise system covering equipment inspection, HR, job orders, and sales quotations.",
-        "Implemented reusable UI components, dynamic forms, data tables, and CRUD workflows using Angular, TypeScript, and Metronic.",
-        "Collaborated with the backend team to integrate APIs and deliver responsive, user-friendly business screens."
+        "Applied Angular features for a Construction Equipment Rental Management System using Angular TypeScript, Metronic 8, and PrimeNG..",
+        "Executed 12+ reusable screens and configuration areas covering Job Orders, Sales Quotations, Equipment Management, Inspection Services, and Project Configuration.",
+        "Developed Inspection Service Order workflows and configuration screens, including Inspection Methods, Inspection Sites, and Inspection Categories."
       ],
       "tools": [
-        "Angular 2+",
-        "Metronic"
+        "Angular",
+        "TypeScript",
+        "Metronic",
+        "PrimeNG",
+        "RxJS",
+        "RESTful APIs"
+      ]
+    },
+    {
+      "jobTitle": "Angular and ABP Developer",
+      "company": "Horizon Group (Egypt branch)",
+      "period": "Oct 2023 - Present",
+      "responsibilities": [
+        "Applied and maintained new features across 6 ERP modules: Inventory, POS, Purchase, CRM, Accounts Payable, and Accounts Receivable using Angular, TypeScript, and ABP Framework.",
+        "Built 10–20 reusable Angular components to improve code reusability and maintain consistency across multiple modules.",
+        "Integrated approximately 30–50 RESTful API endpoints to connect frontend applications with backend services.",
+        "Developed comprehensive POS functionalities covering Item Sales, Service, Basket Management, Advanced Basket, Returns, and Dining Sales.",
+        "Executed Accounts Payable and Accounts Receivable features, including settlement workflows and integration with sales and purchasing transactions."
+      ],
+      "tools": [
+        "Angular",
+        "ABP Framework",
+        "RxJS",
+        "RESTful APIs",
+        "Bootstrap"
       ]
     },
     {
