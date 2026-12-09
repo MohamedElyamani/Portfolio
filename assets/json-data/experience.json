@@ -7,7 +7,8 @@
       "responsibilities": [
         "Applied Angular features for a Construction Equipment Rental Management System using Angular TypeScript, Metronic 8, and PrimeNG..",
         "Executed 12+ reusable screens and configuration areas covering Job Orders, Sales Quotations, Equipment Management, Inspection Services, and Project Configuration.",
-        "Developed Inspection Service Order workflows and configuration screens, including Inspection Methods, Inspection Sites, and Inspection Categories."
+        "Developed Inspection Service Order workflows and configuration screens, including Inspection Methods, Inspection Sites, and Inspection Categories.",
+        "Built Equipment Management and Service Configuration features, including Service Items, Service Types, Project Locations, Project Types, and Customer Setup."
       ],
       "tools": [
         "Angular",
