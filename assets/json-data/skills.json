@@ -77,6 +77,11 @@
           "name": "RXJS",
           "iconType": "image",
           "icon": "./assets/imgs/rxjs.svg"
+        },
+        {
+          "id": 6,
+          "name": "Figma",
+          "icon": "<i class='fa-brands fa-figma'></i>"
         }
       ]
     },
